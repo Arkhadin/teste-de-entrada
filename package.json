@@ -1,0 +1,19 @@
+{
+  "name": "teste-de-entrada",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:db": "vitest run --config vitest.db.config.ts",
+    "test:db:20": "node scripts/repeat.mjs 20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "vitest": "^4.1.12"
+  }
+}
