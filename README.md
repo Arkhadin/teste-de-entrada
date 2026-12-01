@@ -6,9 +6,9 @@ O projeto imita um pedaço de um sistema de ordens de serviço (OS): um número 
 
 ## As regras
 
-- **Sozinho e sem assistente de IA** (ChatGPT, Gemini, Copilot, Claude e parecidos). Documentação oficial e busca na internet podem, e fazem parte do trabalho.
+- **Sozinho, e pode usar IA** (ChatGPT, Gemini, Copilot, Claude e parecidos), documentação oficial e busca na internet. Quem conduz é você: você diz à IA o que fazer, confere o que ela devolve e entende cada linha que entrega.
 - **Dúvidas por escrito**, num comentário na issue da tarefa, com o comando que você rodou e a saída inteira. Marque `@acn3to`. Perguntar bem conta a favor.
-- **Depois da entrega você explica o que fez**, por áudio, com as suas palavras: o que cada teste conferia e por que falhava.
+- **Depois da entrega você explica o que fez**, por áudio, com as suas palavras: o que cada teste conferia, por que falhava, e o que você pediu à IA, se usou. Entregar sem saber explicar não conta.
 - O teste não é promessa de vaga. Serve para os dois lados verem como é trabalhar junto.
 
 ## O que você precisa
