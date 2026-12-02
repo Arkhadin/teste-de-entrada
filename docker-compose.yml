@@ -1,4 +1,4 @@
-# The database of the test. Demo data only: it can be thrown away and created again.
+# O banco do teste. Só dados de demonstração: pode ser apagado e criado de novo.
 services:
   db:
     image: postgres:16-alpine

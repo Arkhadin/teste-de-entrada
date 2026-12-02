@@ -1,5 +1,5 @@
-// Runs `npm run test:db` N times in a row and stops at the first failure.
-// Usage: node scripts/repeat.mjs 20
+// Roda `npm run test:db` N vezes seguidas e para na primeira falha.
+// Uso: node scripts/repeat.mjs 20
 import { spawnSync } from "node:child_process";
 
 const times = Number(process.argv[2] ?? 20);
