@@ -52,6 +52,14 @@ Cada tarefa é uma issue deste repositório, com o que fazer e a "Verificação"
 | [2. Corrigir](../../issues/2) | Consertar o número da OS | O check `tarefa-2` fica verde |
 | [3. Banco](../../issues/3) | Subir o banco e consertar um teste que falha às vezes | O check `tarefa-3` fica verde |
 
+### Segunda etapa
+
+Só para quem terminou as três e recebeu o convite. É uma tarefa mais parecida com o dia a dia: chega o relato de quem usa, sem teste apontando o erro, e a entrega passa por uma revisão nossa.
+
+| Tarefa | O que é | Como você sabe que acabou |
+|---|---|---|
+| [4. Busca](../../issues/5) | Reproduzir com um teste um defeito da busca do catálogo, corrigir e responder à revisão | O check `tarefa-4` fica vermelho no commit do teste e verde no da correção |
+
 ## Como entregar
 
 1. Crie uma branch no seu fork: `git switch -c minha-entrega`.
@@ -73,6 +81,7 @@ Enquanto a tarefa 3 não estiver feita, o `tarefa-3` fica vermelho. É o esperad
 | `npm run test:db` | Roda uma vez o teste que usa o banco |
 | `npm run test:db:20` | Roda esse teste 20 vezes seguidas e para na primeira falha |
 | `docker compose down` | Desliga o banco quando você terminar |
+| `npm run test:catalog` | Roda os testes da busca do catálogo (tarefa 4) |
 
 ## Se travar
 

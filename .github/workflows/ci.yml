@@ -32,3 +32,15 @@ jobs:
       - run: npm ci
       - run: docker compose up -d --wait
       - run: npm run test:db:20
+
+  # Verde quando os testes do catálogo passam (tarefa 4, a segunda etapa).
+  tarefa-4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run test:catalog
