@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 jobs:
-  # Green when task 2 is done.
+  # Verde quando a tarefa 2 está feita.
   tarefa-2:
     runs-on: ubuntu-latest
     steps:
@@ -20,7 +20,7 @@ jobs:
       - run: npm ci
       - run: npm test
 
-  # Green when task 3 is done. The test runs 20 times because it only fails now and then.
+  # Verde quando a tarefa 3 está feita. O teste roda 20 vezes porque só falha de vez em quando.
   tarefa-3:
     runs-on: ubuntu-latest
     steps:
@@ -32,3 +32,15 @@ jobs:
       - run: npm ci
       - run: docker compose up -d --wait
       - run: npm run test:db:20
+
+  # Verde quando os testes do catálogo passam (tarefa 4, a segunda etapa).
+  tarefa-4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run test:catalog

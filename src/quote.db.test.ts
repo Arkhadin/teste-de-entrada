@@ -30,7 +30,7 @@ describe("publicQuote", () => {
     await db.end();
   });
 
-  it("shows the items and nothing of the price", async () => {
+  it("mostra os itens e nada do preço", async () => {
     const quote = await publicQuote(db);
 
     expect(quote.map((item) => item.description)).toEqual([

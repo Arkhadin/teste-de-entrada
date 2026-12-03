@@ -1,9 +1,9 @@
 import type { Client } from "pg";
 
-/** One line of a quote as the customer sees it: what and how many, never the price. */
+/** Uma linha do orçamento como o cliente vê: o quê e quantos, nunca o preço. */
 export type PublicQuoteItem = { id: string; description: string; quantity: number };
 
-/** The quote the customer sees before approving it. The unit price stays inside the company. */
+/** O orçamento que o cliente vê antes de aprovar. O preço unitário fica dentro da empresa. */
 export async function publicQuote(db: Client): Promise<PublicQuoteItem[]> {
   const { rows } = await db.query<PublicQuoteItem>(
     "SELECT id, description, quantity FROM quote_item ORDER BY description",
